@@ -1,0 +1,48 @@
+{
+  "name": "@filipgorny/auth",
+  "version": "0.0.1",
+  "description": "Authentication and user management",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist",
+    "test": "jest"
+  },
+  "keywords": [
+    "auth",
+    "authentication",
+    "user",
+    "catalog"
+  ],
+  "author": "Filip Gorny",
+  "license": "MIT",
+  "private": false,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/filipgorny/auth.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/jest": "^30.0.0",
+    "@types/jsonwebtoken": "^9.0.7",
+    "@types/node": "^25.0.1",
+    "jest": "^30.2.0",
+    "ts-jest": "^29.4.6",
+    "typescript": "^5.3.2"
+  },
+  "dependencies": {
+    "@filipgorny/collection": "^0.0.1",
+    "@filipgorny/types": "^0.0.1",
+    "jsonwebtoken": "^9.0.2",
+    "reflect-metadata": "^0.2.2"
+  }
+}
