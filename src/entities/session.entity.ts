@@ -1,5 +1,5 @@
 import "reflect-metadata";
-import { entity, property, parent, PropertyType } from "@filipgorny/collection";
+import { entity, property, parent, PropertyType } from "@filipgorny/schema";
 import { randomUUID } from "crypto";
 import { User } from "./user.entity";
 

@@ -1,6 +1,7 @@
 import "reflect-metadata";
 import * as jwt from "jsonwebtoken";
-import { Database, Query } from "@filipgorny/collection";
+import { Database, Query } from "@filipgorny/schema";
+import { Inject } from "@filipgorny/di";
 import { Session } from "../entities/session.entity";
 import { User } from "../entities/user.entity";
 
@@ -16,12 +17,13 @@ export interface SessionOptions {
 }
 
 export class SessionManager {
-  private database: Database;
   private secret: string;
   private defaultExpiresIn: string | number;
 
-  constructor(database: Database, options: SessionOptions = {}) {
-    this.database = database;
+  constructor(
+    @Inject("Database") private database: Database,
+    @Inject("SessionOptions") options: SessionOptions = {},
+  ) {
     this.secret =
       options.secret ||
       process.env.JWT_SECRET ||

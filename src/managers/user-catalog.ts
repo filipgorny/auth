@@ -1,14 +1,11 @@
 import "reflect-metadata";
-import { Database, Query, define } from "@filipgorny/collection";
+import { Database, Query, define } from "@filipgorny/schema";
+import { Inject } from "@filipgorny/di";
 import { User } from "../entities/user.entity";
 import { hashPassword, verifyPassword } from "../utils/password.util";
 
 export class UserCatalog {
-  private database: Database;
-
-  constructor(database: Database) {
-    this.database = database;
-  }
+  constructor(@Inject("Database") private database: Database) {}
 
   /**
    * Creates a new user with hashed password
@@ -107,7 +104,7 @@ export class UserCatalog {
 export async function createUserCatalog(
   databasePath: string = ":memory:",
 ): Promise<UserCatalog> {
-  const { SqlitePersistence } = await import("@filipgorny/collection");
+  const { SqlitePersistence } = await import("@filipgorny/schema");
 
   // Create schema
   const schema = define().register(User).getSchema();

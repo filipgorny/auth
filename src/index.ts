@@ -3,7 +3,7 @@ export { User } from "./entities/user.entity";
 export { Session } from "./entities/session.entity";
 
 // Managers
-export { UserCatalog, createUserCatalog } from "./managers/user-catalog";
+export { UserCatalog } from "./managers/user-catalog";
 export {
   SessionManager,
   JwtPayload,

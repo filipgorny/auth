@@ -1,5 +1,5 @@
 import "reflect-metadata";
-import { entity, property } from "@filipgorny/collection";
+import { entity, property } from "@filipgorny/schema";
 import { randomUUID } from "crypto";
 
 @entity()
