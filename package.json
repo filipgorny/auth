@@ -40,7 +40,7 @@
     "typescript": "^5.3.2"
   },
   "dependencies": {
-    "@filipgorny/collection": "^0.0.1",
+    "@filipgorny/schema": "^0.0.1",
     "@filipgorny/types": "^0.0.1",
     "jsonwebtoken": "^9.0.2",
     "reflect-metadata": "^0.2.2"
